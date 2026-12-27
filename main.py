@@ -57,7 +57,7 @@ class PluginImpl(Plugin):
         self._manifest = PluginManifest(
             plugin_id="plugin_lang_sandbox",
             name="Language sandbox",
-            version="1.0.0",
+            version="1.0.1",
             api_version="1.0",
             entry_point="main.PluginImpl",
             description="Private Node.js and .NET. The copies installed on this computer are not used.",
